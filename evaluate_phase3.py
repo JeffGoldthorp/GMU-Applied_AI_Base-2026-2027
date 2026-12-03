@@ -22,7 +22,25 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
 
 QUESTIONS = [
-    "What are the best practices for preventing excavation damage to buried telecommunications facilities?"
+    "What are the best practices for preventing excavation damage to buried telecommunications facilities?",
+
+    "What measures can telecommunications providers implement to prevent service outages caused by power failures?",
+
+    "What are the best practices for improving 911 network reliability?",
+
+    "How can telecommunications providers improve network resilience during natural disasters?",
+
+    "What steps should network operators take to prevent fiber optic cable damage?",
+
+    "What are the recommended practices for backup power systems in telecommunications facilities?",
+
+    "How can telecommunications providers improve coordination during network outage recovery?",
+
+    "What preventive maintenance practices can reduce telecommunications infrastructure failures?",
+
+    "What are the best practices for identifying and mitigating single points of failure in telecommunications networks?",
+
+    "What are the recommended procedures for reporting and investigating telecommunications service outages?"
 ]
 
 
