@@ -1,0 +1,68 @@
+[
+  {
+    "question_number": 1,
+    "previous_score": null,
+    "accuracy": null,
+    "completeness": null,
+    "citation_correctness": null,
+    "grounding": null,
+    "relevance": null,
+    "unsupported_claims": null,
+    "notes": ""
+  },
+  {
+    "question_number": 2,
+    "previous_score": null,
+    "accuracy": null,
+    "completeness": null,
+    "citation_correctness": null,
+    "grounding": null,
+    "relevance": null,
+    "unsupported_claims": null,
+    "notes": ""
+  },
+  {
+    "question_number": 3,
+    "previous_score": null,
+    "accuracy": null,
+    "completeness": null,
+    "citation_correctness": null,
+    "grounding": null,
+    "relevance": null,
+    "unsupported_claims": null,
+    "notes": ""
+  },
+  {
+    "question_number": 4,
+    "previous_score": null,
+    "accuracy": null,
+    "completeness": null,
+    "citation_correctness": null,
+    "grounding": null,
+    "relevance": null,
+    "unsupported_claims": null,
+    "notes": ""
+  },
+  {
+    "question_number": 5,
+    "previous_score": null,
+    "accuracy": null,
+    "completeness": null,
+    "citation_correctness": null,
+    "grounding": null,
+    "relevance": null,
+    "unsupported_claims": null,
+    "notes": ""
+  },
+  {
+    "question_number": 6,
+    "previous_score": null,
+    "accuracy": null,
+    "completeness": null,
+    "citation_correctness": null,
+    "grounding": null,
+    "relevance": null,
+    "unsupported_claims": null,
+    "notes": ""
+  }
+]

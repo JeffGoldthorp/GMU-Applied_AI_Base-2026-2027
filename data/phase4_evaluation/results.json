@@ -1,0 +1,11 @@
+{
+  "questions": 6,
+  "generated": 6,
+  "citation_metadata_matches": 25,
+  "total_citations": 25,
+  "citation_metadata_accuracy": 100.0,
+  "average_latency": 14.59,
+  "average_input_tokens": 3674.17,
+  "average_output_tokens": 809.5,
+  "review_status": "Independent scoring pending"
+}
