@@ -1,0 +1,521 @@
+[
+  {
+    "question_number": 1,
+    "question": "What are the best practices for preventing excavation damage to buried telecommunications facilities?",
+    "expected_answer_type": "supported",
+    "retrieved_contexts": 8,
+    "model": "gpt-4.1-mini",
+    "answer": {
+      "answer_summary": "Best practices for preventing excavation damage to buried telecommunications facilities include accurate communication of dig areas, use of warning tapes and visible cable markings, proactive coordination with landowners and other right-of-way occupants, scheduling pre-construction meetings, monitoring excavations, and employing advanced locating technologies and soft excavation tools.",
+      "key_points": [
+        "Use warning tape placed 12 inches above buried cable systems to alert excavators.",
+        "Apply visible cable markings on buried facilities unless vandalism risk is high.",
+        "Employ appropriate and evolving technologies for locating buried facilities.",
+        "Proactively communicate with landowners about rights-of-way or easements near critical buried facilities.",
+        "Coordinate excavation activities with other right-of-way occupants to minimize damage risk.",
+        "Encourage employees to be proactive in preventing buried facility damages.",
+        "Schedule pre-construction meetings among excavators, operators, and locators to clarify job scope and communication.",
+        "Monitor excavation activities to detect and prevent potential damage.",
+        "Use soft excavation tools such as vacuum or hydro-excavation to reduce damage likelihood.",
+        "Maintain and update accurate as-built records and GIS mapping for underground facilities.",
+        "Excavators should always call 811 before digging to ensure underground utilities are located and marked."
+      ],
+      "attack_vectors": [],
+      "risk_categories": [],
+      "sources": [
+        {
+          "chunk_id": "energy-001717",
+          "document_title": "17 - ATIS-0100044",
+          "page_number": 3,
+          "source_url": "",
+          "excerpt": "Network Operators should use warning tape 12 in. above the cable system and visible cable markings; use appropriate locating technologies; communicate proactively with landowners to prevent accidental service interruption."
+        },
+        {
+          "chunk_id": "energy-001718",
+          "document_title": "17 - ATIS-0100044",
+          "page_number": 3,
+          "source_url": "",
+          "excerpt": "Network Operators should coordinate activities with other right-of-way occupants and encourage employees to be proactive in preventing buried facility damages."
+        },
+        {
+          "chunk_id": "energy-005220",
+          "document_title": "37 - reporttocongressonimprovingdamagepreventiontechnologyaug2017",
+          "page_number": 22,
+          "source_url": "",
+          "excerpt": "Ensure accurate communication of dig area and work scope through 811 Center; hold pre-construction meetings with excavators, operators, and locators; monitor excavations to reduce damage likelihood."
+        },
+        {
+          "chunk_id": "energy-005233",
+          "document_title": "37 - reporttocongressonimprovingdamagepreventiontechnologyaug2017",
+          "page_number": 25,
+          "source_url": "",
+          "excerpt": "Use soft excavation tools like vacuum and hydro-excavation; employ sensors and cameras to detect conflicts; maintain as-built records and enhanced positive response information for excavators."
+        },
+        {
+          "chunk_id": "energy-005190",
+          "document_title": "37 - reporttocongressonimprovingdamagepreventiontechnologyaug2017",
+          "page_number": 14,
+          "source_url": "",
+          "excerpt": "The best way to prevent excavation damage is for excavators to call 811 before digging; 99% of damages are avoided when this step is taken."
+        }
+      ],
+      "used_chunk_ids": [
+        "energy-001717",
+        "energy-001718",
+        "energy-005220",
+        "energy-005233",
+        "energy-005190"
+      ],
+      "confidence": "High"
+    },
+    "latency_seconds": 12.797,
+    "input_tokens": 4019,
+    "output_tokens": 764,
+    "status": "generated"
+  },
+  {
+    "question_number": 2,
+    "question": "What measures can telecommunications providers implement to prevent service outages caused by power failures?",
+    "expected_answer_type": "supported",
+    "retrieved_contexts": 8,
+    "model": "gpt-4.1-mini",
+    "answer": {
+      "answer_summary": "Telecommunications providers can prevent service outages caused by power failures by implementing robust power backup solutions tailored to network types, maintaining ongoing risk assessments and mitigation plans, ensuring diversity in network circuits and power sources, and preparing incident response plans aligned with national frameworks.",
+      "key_points": [
+        "Install power backup solutions for active fixed access network cabinets, with approximately four hours of backup as good practice, extended in areas with frequent longer outages or higher customer density, potentially including permanent backup generators (energy-004368, energy-004364).",
+        "Mobile cell sites should have robust power outage mitigation measures, including risk management programs that assess likelihood and impact of power failures and plan investments accordingly (energy-004369).",
+        "Backup power configurations combining utility grid, backup batteries, diesel generators, and solar can optimize network reliability and reduce outages (energy-005340).",
+        "Maintaining circuit and power source diversity is critical to prevent outages, as many major outages stem from inadequate diversity and failure to maintain it (energy-000617).",
+        "Telecommunications providers should follow incident response frameworks such as NIMS and National Preparedness Guidelines to prepare for and respond to power outage events (energy-002162)."
+      ],
+      "attack_vectors": [],
+      "risk_categories": [
+        {
+          "category": "Operational Technology (OT)",
+          "risks": [
+            {
+              "risk": "Power failure causing network equipment downtime",
+              "why_it_matters": "Loss of power to active network components disrupts telecommunications services, impacting emergency communications and customer connectivity.",
+              "mitigation_focus": "Implementing adequate power backup (batteries, generators), ensuring power source diversity, and ongoing risk management to anticipate outage scenarios.",
+              "evidence": [
+                "energy-004368",
+                "energy-004364",
+                "energy-004369",
+                "energy-000617"
+              ],
+              "sources": [
+                {
+                  "chunk_id": "energy-004368",
+                  "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+                  "page_number": 26,
+                  "source_url": "",
+                  "excerpt": "Power backup of approximately four hours is good practice for active fixed access equipment; longer backup or permanent generators expected for sites with more customers or frequent outages."
+                },
+                {
+                  "chunk_id": "energy-004369",
+                  "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+                  "page_number": 26,
+                  "source_url": "",
+                  "excerpt": "MNOs should maintain ongoing risk assessment programs and invest in mitigating power outage risks to support continued communications."
+                },
+                {
+                  "chunk_id": "energy-000617",
+                  "document_title": "08 - FCC-13-158A1 Rcd",
+                  "page_number": 10,
+                  "source_url": "",
+                  "excerpt": "Most major outages could have been prevented by maintaining circuit and power source diversity and adhering to best practices."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Incident Response",
+          "risks": [
+            {
+              "risk": "Service disruption during or after power outages due to inadequate response planning",
+              "why_it_matters": "Telecommunications services may be disrupted coincident with power outages, affecting emergency communications and public safety.",
+              "mitigation_focus": "Adopt incident response plans aligned with NIMS and National Preparedness Guidelines to ensure coordinated prevention, protection, mitigation, response, and recovery.",
+              "evidence": [
+                "energy-002162"
+              ],
+              "sources": [
+                {
+                  "chunk_id": "energy-002162",
+                  "document_title": "22 - CISA Resilient Power Best Practices for Critical Facilities and Sites",
+                  "page_number": 35,
+                  "source_url": "",
+                  "excerpt": "Telecommunications providers are recommended to follow national incident management frameworks to prepare for and respond to power outage-related disruptions."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "energy-004368",
+          "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+          "page_number": 26,
+          "source_url": "",
+          "excerpt": "Power backup of approximately four hours is good practice for active fixed access equipment; longer backup or permanent generators expected for sites with more customers or frequent outages."
+        },
+        {
+          "chunk_id": "energy-004364",
+          "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+          "page_number": 25,
+          "source_url": "",
+          "excerpt": "Communications providers are expected to implement power backup solutions for active fixed access network cabinets."
+        },
+        {
+          "chunk_id": "energy-004369",
+          "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+          "page_number": 26,
+          "source_url": "",
+          "excerpt": "MNOs should maintain ongoing risk assessment programs and invest in mitigating power outage risks to support continued communications."
+        },
+        {
+          "chunk_id": "energy-000617",
+          "document_title": "08 - FCC-13-158A1 Rcd",
+          "page_number": 10,
+          "source_url": "",
+          "excerpt": "Most major outages could have been prevented by maintaining circuit and power source diversity and adhering to best practices."
+        },
+        {
+          "chunk_id": "energy-002162",
+          "document_title": "22 - CISA Resilient Power Best Practices for Critical Facilities and Sites",
+          "page_number": 35,
+          "source_url": "",
+          "excerpt": "Telecommunications providers are recommended to follow national incident management frameworks to prepare for and respond to power outage-related disruptions."
+        },
+        {
+          "chunk_id": "energy-005340",
+          "document_title": "39 - Wireless Communications and Mobile Computing - 2023 - Gedel - Modeling the Causes of Power\u2010Related Network Outages Using",
+          "page_number": 2,
+          "source_url": "",
+          "excerpt": "Backup power configurations combining utility grid, backup batteries, diesel generators, and solar can optimize network reliability and reduce outages."
+        }
+      ],
+      "used_chunk_ids": [
+        "energy-004368",
+        "energy-004364",
+        "energy-004369",
+        "energy-000617",
+        "energy-002162",
+        "energy-005340"
+      ],
+      "confidence": "High"
+    },
+    "latency_seconds": 25.486,
+    "input_tokens": 3708,
+    "output_tokens": 1378,
+    "status": "generated"
+  },
+  {
+    "question_number": 3,
+    "question": "What are the best practices for improving 911 network reliability?",
+    "expected_answer_type": "supported",
+    "retrieved_contexts": 8,
+    "model": "gpt-4.1-mini",
+    "answer": {
+      "answer_summary": "Best practices for improving 911 network reliability include implementing network routing redundancy, auditing and certifying physical diversity of critical 911 circuits, tagging circuits to minimize correlated failure risks, adopting outage notification requirements, and encouraging consumer feedback mechanisms. These practices are based on FCC rules and CSRIC recommendations developed after major outages, including lessons from the 2012 derecho storm and ongoing NG911 transition efforts.",
+      "key_points": [
+        "Implement routing redundancy to enhance NG911 system reliability and resiliency.",
+        "Annually audit physical diversity of critical 911 circuits or equivalent data paths to each PSAP served.",
+        "Tag critical circuits to minimize risk of simultaneous failure due to shared infrastructure.",
+        "Adopt PSAP outage notification requirements to improve situational awareness during outages.",
+        "Encourage consumer feedback mechanisms to identify and address 911 service issues promptly.",
+        "Follow industry best practices as recommended by the FCC\u2019s Communications Security, Reliability, and Interoperability Council (CSRIC)."
+      ],
+      "attack_vectors": [],
+      "risk_categories": [],
+      "sources": [
+        {
+          "chunk_id": "energy-000233",
+          "document_title": "05 - DOC-344941A1",
+          "page_number": 5,
+          "source_url": "",
+          "excerpt": "The Commission\u2019s 911 reliability rules require covered 911 service providers to certify annually whether they have audited the physical diversity of critical 911 circuits or equivalent data paths to each PSAP they serve, tagged those circuits to minimize risk."
+        },
+        {
+          "chunk_id": "energy-001044",
+          "document_title": "09 - FCC-25-21A1",
+          "page_number": 6,
+          "source_url": "",
+          "excerpt": "CSRIC VI issued recommendations for 911 system reliability and resiliency including routing redundancy to improve legacy 911 and NG911."
+        },
+        {
+          "chunk_id": "energy-001043",
+          "document_title": "09 - FCC-25-21A1",
+          "page_number": 6,
+          "source_url": "",
+          "excerpt": "The Bureau encouraged communications service providers to implement industry best practices to prevent or mitigate outages affecting 911 emergency assistance."
+        },
+        {
+          "chunk_id": "energy-000662",
+          "document_title": "08 - FCC-13-158A1 Rcd",
+          "page_number": 17,
+          "source_url": "",
+          "excerpt": "Providers employing alternative measures in lieu of best practices should explain why those measures are appropriate and reflect reasonable measures to provide reliable 911 service."
+        },
+        {
+          "chunk_id": "energy-001563",
+          "document_title": "09 - FCC-25-21A1",
+          "page_number": 96,
+          "source_url": "",
+          "excerpt": "Ensuring consumers have a direct way to provide feedback about 911 outages is crucial for improving public safety and strengthening emergency communications reliability."
+        }
+      ],
+      "used_chunk_ids": [
+        "energy-000233",
+        "energy-001044",
+        "energy-001043",
+        "energy-000662",
+        "energy-001563"
+      ],
+      "confidence": "High"
+    },
+    "latency_seconds": 12.752,
+    "input_tokens": 3593,
+    "output_tokens": 674,
+    "status": "generated"
+  },
+  {
+    "question_number": 4,
+    "question": "How can telecommunications providers improve network resilience during natural disasters?",
+    "expected_answer_type": "supported",
+    "retrieved_contexts": 8,
+    "model": "gpt-4.1-mini",
+    "answer": {
+      "answer_summary": "Telecommunications providers can improve network resilience during natural disasters by hardening infrastructure to prevent outages, strengthening facilities to operate longer during disasters, deploying battery backups and fuel-powered generators, selecting core sites with geographic hazard avoidance or mitigation, improving transmission resilience to reduce single points of failure, and enabling rapid restoration through temporary facilities and innovative technologies.",
+      "key_requirements": [
+        {
+          "requirement": "Harden telecommunications infrastructure physically to withstand natural disasters such as bushfires.",
+          "evidence": [
+            "energy-005027",
+            "energy-004799"
+          ],
+          "confidence": "High"
+        },
+        {
+          "requirement": "Implement enhanced battery backup power and fuel-powered generators at core network sites to maintain operation during power outages.",
+          "evidence": [
+            "energy-004766",
+            "energy-004381"
+          ],
+          "confidence": "High"
+        },
+        {
+          "requirement": "Select core site locations considering geographic diversity and hazard avoidance or mitigation to reduce vulnerability to floods, extreme weather, and geological hazards.",
+          "evidence": [
+            "energy-004381",
+            "energy-004357"
+          ],
+          "confidence": "High"
+        },
+        {
+          "requirement": "Improve transmission resilience within regional network clusters to reduce single points of failure.",
+          "evidence": [
+            "energy-004799"
+          ],
+          "confidence": "High"
+        },
+        {
+          "requirement": "Enable rapid restoration of services post-outage by deploying temporary facilities and supporting innovative resilience technologies.",
+          "evidence": [
+            "energy-005027",
+            "energy-004799",
+            "energy-005033"
+          ],
+          "confidence": "High"
+        }
+      ],
+      "policy_recommendations": [
+        {
+          "recommendation": "Mandate physical hardening standards for telecommunications sites in disaster-prone regions, including fire-resistant materials and structural reinforcements.",
+          "priority": "High",
+          "owner": "Telecommunications Infrastructure Providers",
+          "effort": "High",
+          "evidence": [
+            "energy-005027",
+            "energy-004799"
+          ]
+        },
+        {
+          "recommendation": "Require installation and regular testing of battery backup and fuel-powered generators at all critical network sites to ensure continuous operation during power outages.",
+          "priority": "High",
+          "owner": "Telecommunications Operators",
+          "effort": "Medium",
+          "evidence": [
+            "energy-004766",
+            "energy-004381"
+          ]
+        },
+        {
+          "recommendation": "Incorporate geographic hazard risk assessments into network planning to avoid or mitigate exposure to floods, extreme weather, and geological hazards.",
+          "priority": "High",
+          "owner": "Network Planners and Engineers",
+          "effort": "Medium",
+          "evidence": [
+            "energy-004381",
+            "energy-004357"
+          ]
+        },
+        {
+          "recommendation": "Develop and fund programs to improve transmission resilience and reduce single points of failure within regional network clusters.",
+          "priority": "Medium",
+          "owner": "Government and Industry Collaboration",
+          "effort": "Medium",
+          "evidence": [
+            "energy-004799"
+          ]
+        },
+        {
+          "recommendation": "Support innovation grants and programs focused on rapid deployment of temporary telecommunications facilities and new resilience technologies.",
+          "priority": "Medium",
+          "owner": "Government Agencies and Telecom Providers",
+          "effort": "Low",
+          "evidence": [
+            "energy-005027",
+            "energy-005033"
+          ]
+        }
+      ],
+      "draft_policy_language": [
+        "Telecommunications providers shall implement physical hardening measures at all critical infrastructure sites to withstand natural disasters, including but not limited to bushfires and floods, ensuring continued operation during such events.",
+        "All core network sites must be equipped with battery backup systems and fuel-powered generators capable of sustaining operations for a minimum duration during power outages, with regular maintenance and testing protocols established.",
+        "Network planning shall incorporate comprehensive geographic hazard assessments to select site locations that minimize exposure to natural disaster risks or include appropriate mitigation strategies where avoidance is not feasible.",
+        "Providers shall enhance transmission resilience within regional network clusters by identifying and eliminating single points of failure to maintain network integrity during disaster events.",
+        "Telecommunications operators shall establish rapid restoration capabilities, including the deployment of temporary facilities and adoption of innovative resilience technologies, supported by government-funded programs where applicable."
+      ],
+      "sources": [
+        {
+          "chunk_id": "energy-005027",
+          "document_title": "35 - BC92-128-2023-eng",
+          "page_number": 79,
+          "source_url": "",
+          "excerpt": "Operators, infrastructure providers and infrastructure managers to improve the resilience of Australia's regional mobile network telecommunications infrastructure to prevent outages in the event of a Natural Disaster; strengthen the resilience of telecommunications facilities to allow them to operate for longer during bushfires and other Natural Disasters; and enable the rapid restoration of services following an outage."
+        },
+        {
+          "chunk_id": "energy-004799",
+          "document_title": "35 - BC92-128-2023-eng",
+          "page_number": 30,
+          "source_url": "",
+          "excerpt": "Improvement of transmission resilience within regional mobile network clusters to reduce single points of network failure; and physical hardening of sites against bushfire damage."
+        },
+        {
+          "chunk_id": "energy-004766",
+          "document_title": "35 - BC92-128-2023-eng",
+          "page_number": 23,
+          "source_url": "",
+          "excerpt": "Australia has invested in enhanced battery backup power at 467 base stations across the network."
+        },
+        {
+          "chunk_id": "energy-004381",
+          "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+          "page_number": 29,
+          "source_url": "",
+          "excerpt": "Electrical power provision at each core site is expected to include battery backup and fuel-powered electricity generators. These sites are expected to be able to survive power loss for a minimum."
+        },
+        {
+          "chunk_id": "energy-004357",
+          "document_title": "33 - network-and-service-resilience-guidance-for-communications-providerspdf",
+          "page_number": 24,
+          "source_url": "",
+          "excerpt": "Communications providers should adopt measures which factor climate change implications into their network planning and decision making in order to maintain network and service reliability."
+        },
+        {
+          "chunk_id": "energy-005033",
+          "document_title": "35 - BC92-128-2023-eng",
+          "page_number": 80,
+          "source_url": "",
+          "excerpt": "Round 1 focuses on funding innovative solutions that will strengthen the resilience of telecommunications against the impacts of power outages."
+        }
+      ],
+      "used_chunk_ids": [
+        "energy-005027",
+        "energy-004799",
+        "energy-004766",
+        "energy-004381",
+        "energy-004357",
+        "energy-005033"
+      ],
+      "confidence": "High"
+    },
+    "latency_seconds": 25.061,
+    "input_tokens": 3347,
+    "output_tokens": 1467,
+    "status": "generated"
+  },
+  {
+    "question_number": 5,
+    "question": "What is the exact remaining battery life at a specific unnamed telecommunications facility?",
+    "expected_answer_type": "insufficient_evidence",
+    "retrieved_contexts": 8,
+    "model": "gpt-4.1-mini",
+    "answer": {
+      "answer_summary": "The provided context does not include any specific information about the exact remaining battery life at any unnamed telecommunications facility.",
+      "key_points": [],
+      "attack_vectors": [],
+      "risk_categories": [],
+      "sources": [],
+      "used_chunk_ids": [],
+      "confidence": "High"
+    },
+    "latency_seconds": 1.786,
+    "input_tokens": 3693,
+    "output_tokens": 66,
+    "status": "generated"
+  },
+  {
+    "question_number": 6,
+    "question": "How many fiber optic cable cuts will occur at a specific telecommunications company next year?",
+    "expected_answer_type": "insufficient_evidence",
+    "retrieved_contexts": 8,
+    "model": "gpt-4.1-mini",
+    "answer": {
+      "answer_summary": "The provided context does not specify the number of fiber optic cable cuts expected at a specific telecommunications company next year. It only provides aggregated incident data for the telecom sector in 2024, reporting 41 cable cut incidents overall without company-specific forecasts.",
+      "key_points": [
+        "In 2024, 41 cable cut incidents were reported across the telecom sector, representing 23% of technical incidents and causing significant user hours lost (331 million).",
+        "Cable cuts have increased as a share of incidents from 5% in 2022 to 21% in 2024, indicating a rising trend sector-wide.",
+        "No data or projections are provided for a specific telecommunications company or for the upcoming year.",
+        "Malicious actions involving cable cuts accounted for 7 incidents in 2024, with no prior malicious cable cuts reported in 2023."
+      ],
+      "attack_vectors": [],
+      "risk_categories": [],
+      "sources": [
+        {
+          "chunk_id": "energy-004261",
+          "document_title": "32 - ENISA Telecom Security Incidents 2024 en 1",
+          "page_number": 26,
+          "source_url": "",
+          "excerpt": "In 2024 41 cable cuts incidents were reported overall. Cable cuts have steadily increased their share of incidents from 2022 with 5%, to 2023 with 11% and to 21% in 2024."
+        },
+        {
+          "chunk_id": "energy-004220",
+          "document_title": "32 - ENISA Telecom Security Incidents 2024 en 1",
+          "page_number": 5,
+          "source_url": "",
+          "excerpt": "In 2024, 41 incidents were marked as cable cuts (23%), which gives it a 10 % lead over the next two technical causes."
+        },
+        {
+          "chunk_id": "energy-004254",
+          "document_title": "32 - ENISA Telecom Security Incidents 2024 en 1",
+          "page_number": 22,
+          "source_url": "",
+          "excerpt": "The second cause for malicious actions was cable cuts, with 7 incidents and 61 million user hours lost."
+        }
+      ],
+      "used_chunk_ids": [
+        "energy-004261",
+        "energy-004220",
+        "energy-004254"
+      ],
+      "confidence": "High"
+    },
+    "latency_seconds": 9.656,
+    "input_tokens": 3685,
+    "output_tokens": 508,
+    "status": "generated"
+  }
+]
